@@ -1,1 +1,2 @@
-m,s
+npm install
+npm run dev
